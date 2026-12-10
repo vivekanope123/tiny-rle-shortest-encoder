@@ -1,0 +1,1 @@
+a=require('fs'),p=process.env,e=p.MAKEFUN_INPUT_DIR||'/input',o=p.MAKEFUN_OUTPUT_DIR||'/output',i=a.readdirSync(e)[0],a.writeFileSync(o+'/'+i.slice(0,-2)+'out',(''+a.readFileSync(e+'/'+i)).replace(/^.*\n|(.)\1*/g,(m,c)=>m.length+c||''))
